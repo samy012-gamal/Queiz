@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Quize app</title>
+</head>
+<body>
+
+  <div class="final" style="display: none;">
+    <h2>you answered all quesyion</h2>
+    <p class="score"></p>
+    <h4>Tray Again?</h4>
+    <button id="again"> again</button>
+  </div>
+  <div class="Quize">
+    <div class="count">
+      <p class="current"></p>
+      <p class="adition">/</p>
+      <p class="total"></p>
+    </div>
+    <h2 id="question"></h2>
+    <label id="a1" class="container"></label>
+    <label id="a2" class="container"></label>
+    <label id="a3" class="container"></label>
+    <label id="a4" class="container"></label>
+    <button id="next">submit</button>
+  </div>
+  <div class="setting">
+    <h2>Quize setting</h2>
+    <label for="category">Select Category</label>
+    <select name="" id="category">
+      <option value="9">General knowledge</option>
+      <option value="27">Animals</option>
+      <option value="23">History</option>
+      <option value="21">Sport</option>
+    </select>
+
+    <div>
+      <label for="difficult">Select Level</label>
+      <label for="easy">
+        <input type="radio" id="easy"/>
+        Easy
+      </label>
+        <label for="medium">
+        <input type="radio" id="medium"/>
+        Medium
+      </label>
+        <label for="hard">
+        <input type="radio" id="hard"/>
+      Hard
+      </label>
+    </div>
+    <div>
+      <label for="Question">Number Of Question</label>
+      <input type="number" id="Question"/>
+    </div>
+    <button id="startbtn" class="submite">Start Quize</button>
+  </div>
+  <script type="module" src="main.js"></script>
+
+</body>
+</html>
